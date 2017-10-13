@@ -1,0 +1,1 @@
+Please refer to [*"How to setup your first bootstrap project"*](https://github.com/johansyd/rude-booter/wiki/How-to-setup-your-first-bootstrap-project) for how to get started.
