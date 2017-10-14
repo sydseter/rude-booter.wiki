@@ -3,5 +3,5 @@ You start by setting up you bootstrap project. The [vagrant-bootstrap](https://g
 the [.rude-booter.json](https://github.com/johansyd/vagrant-bootstrap/blob/master/.rude-booter.json) file define the source for your projects and the locations where they will be cloned.
 The config also support running an installation script for each project. This can be used to streamline setting up the frontend for your projects. Any backend installation and provisioning is better done through vagrant.
 
-[vagrant_plugins](https://github.com/johansyd/vagrant-bootstrap/blob/master/vagrant_plugins) is the file where all the vagrant plugins will be defined. We will move this to [.rude-booter.json](https://github.com/johansyd/vagrant-bootstrap/blob/master/.rude-booter.json) in the future, but that is where they are now.
+*vagrant plugins* is defined by adding them to the [.rude-booter.json](https://github.com/johansyd/vagrant-bootstrap/blob/master/.rude-booter.json). Any plugins you add will be installed.
 
